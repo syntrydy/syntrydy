@@ -1,6 +1,6 @@
 # Mougang Thomas Gasmyr
 
-**Senior Software & AI Engineer** · AI Systems & Identity<br>
+**Senior AI & Software Engineer** · AI Systems & Identity<br>
 Douala, Cameroon, Africa (UTC+1) · Remote worldwide · English and French
 
 I build AI agents and the backend systems that control their actions. I have 12 years of software engineering experience, including more than 8 working remotely with U.S. teams, mainly on enterprise identity.
@@ -13,7 +13,7 @@ I build AI agents and the backend systems that control their actions. I have 12 
 A hackathon prototype for anonymous incident reports. AI can suggest details, but only a reviewer can verify a case or send a community alert. [Case study](https://mougang.africalineage.com/work/sentinel/)
 
 **[CodeShield](https://github.com/syntrydy/codeshield)** · Python, LangGraph, FastAPI<br>
-Up to four AI specialists review a pull request in parallel. In its first complete evaluation, it found 5 of 14 known issues, and [the README explains why](https://github.com/syntrydy/codeshield#results).
+Up to four AI specialists review a pull request in parallel. After I fixed two of its tools, it found 10 of 14 known issues in its own evaluation, up from 5. It also blocked a correct change, and [the README compares both runs](https://github.com/syntrydy/codeshield#results).
 
 **[Agama Lab](https://mougang.africalineage.com/work/agamalab/)** · React, TypeScript, Java<br>
 At Gluu, I built the visual editor for enterprise sign-in flows.
@@ -42,6 +42,6 @@ I'm open to remote roles in AI engineering, applied AI and senior backend, and t
 
 ## En français
 
-Je suis ingénieur logiciel et IA senior, basé à Douala, au Cameroun. Je développe des agents IA et les systèmes backend qui encadrent leurs actions. J'ai douze ans d'expérience en génie logiciel, notamment en gestion des identités et des accès. Je travaille à distance avec des équipes internationales, en français et en anglais.
+Je suis ingénieur IA et logiciel senior, basé à Douala, au Cameroun. Je développe des agents IA et les systèmes backend qui encadrent leurs actions. J'ai douze ans d'expérience en génie logiciel, notamment en gestion des identités et des accès. Je travaille à distance avec des équipes internationales, en français et en anglais.
 
 [Portfolio en français](https://mougang.africalineage.com/fr/) · [Collaborer avec moi](https://mougang.africalineage.com/fr/collaboration/) · [Qualifications](https://mougang.africalineage.com/fr/a-propos/qualifications/)
