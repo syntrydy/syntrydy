@@ -13,7 +13,7 @@ I build AI agents and the backend systems that control their actions. I have 12 
 A hackathon prototype for anonymous incident reports. AI can suggest details, but only a reviewer can verify a case or send a community alert. [Case study](https://mougang.africalineage.com/work/sentinel/)
 
 **[CodeShield](https://github.com/syntrydy/codeshield)** · Python, LangGraph, FastAPI<br>
-Up to four AI specialists review a pull request in parallel. The only two saved evaluation results both missed a known issue, so I wrote about [what a completed review really proves](https://mougang.africalineage.com/lab/codeshield/).
+Up to four AI specialists review a pull request in parallel. In its first complete evaluation, it found 5 of 14 known issues, and [the README explains why](https://github.com/syntrydy/codeshield#results).
 
 **[Agama Lab](https://mougang.africalineage.com/work/agamalab/)** · React, TypeScript, Java<br>
 At Gluu, I built the visual editor for enterprise sign-in flows.
